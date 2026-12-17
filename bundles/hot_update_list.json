@@ -1,12 +1,12 @@
 {
-    "versionId": "26-12-04-09-50-50-85827892",
+    "versionId": "26-12-16-17-03-02-23582173",
     "abInfos": [
         {
-            "name": "ab3fe82075c2a99570e2fa0537edbdd0.idx",
-            "hash": "26-12-04-09-50-50-85827892",
-            "md5": "bb670a7edba19ae1cb883158a597be49",
-            "totalSize": 3859535,
-            "abSize": 36702708,
+            "name": "f8a0d60a21ce34d88938645d85d600f0.idx",
+            "hash": "26-12-16-17-03-02-23582173",
+            "md5": "34f09741467136ee7be17f14fb3d7506",
+            "totalSize": 3859526,
+            "abSize": 36702916,
             "cid": 1,
             "cat": 1
         },
@@ -308,11 +308,11 @@
             "cid": 36
         },
         {
-            "name": "config/buff_template_holder.a2bb13.ab",
-            "hash": "802e2eba674ee14472c6ff878b0e811e",
-            "md5": "55cc016c1642fe5e7084b53dadcd8ff5",
-            "totalSize": 1772393,
-            "abSize": 2255810,
+            "name": "config/buff_template_holder.118f18.ab",
+            "hash": "a34e945f6a3dedbaabff0d1ffb9c7e48",
+            "md5": "80235cc33e340675af4172b18cc97b3d",
+            "totalSize": 1774055,
+            "abSize": 2257733,
             "cid": 37
         },
         {
@@ -24210,11 +24210,11 @@
             "meta": 1
         },
         {
-            "name": "anon/b5b776ef1cd4fed2f9ef42fa6ac19f7b.bin",
+            "name": "anon/3ea884176850213506fc902b33c7b52f.bin",
             "hash": "969a",
             "md5": "969a",
-            "totalSize": 2076639,
-            "abSize": 2636972,
+            "totalSize": 2077099,
+            "abSize": 2636607,
             "cid": 2694,
             "meta": 1
         },
@@ -24819,11 +24819,11 @@
             "meta": 1
         },
         {
-            "name": "anon/81bacdca52161d3611efde8d1a554411.bin",
+            "name": "anon/4dca1854dea072860f26835b269f5c9c.bin",
             "hash": "d21c",
             "md5": "d21c",
-            "totalSize": 1315076,
-            "abSize": 1327478,
+            "totalSize": 1319679,
+            "abSize": 1333278,
             "cid": 2761,
             "cat": 1,
             "meta": 1
@@ -51414,11 +51414,11 @@
             "cid": 5761
         },
         {
-            "name": "battle/enm_pfb_29.f93dc8.ab",
-            "hash": "65c3282016aa64f5d2aea37009944a66",
-            "md5": "101f8487d76ed0433a457c7555a012b3",
-            "totalSize": 326071,
-            "abSize": 413920,
+            "name": "battle/enm_pfb_29.60f7ad.ab",
+            "hash": "766ad562ef3c59c1842aa2c470e5c07c",
+            "md5": "902b6041e21f563f825e3465388ce46d",
+            "totalSize": 325963,
+            "abSize": 413919,
             "pid": "lpack_init5",
             "cid": 5762
         },
@@ -145559,7 +145559,7 @@
             "cid": 16085
         }
     ],
-    "manifestName": "ab3fe82075c2a99570e2fa0537edbdd0.idx",
+    "manifestName": "f8a0d60a21ce34d88938645d85d600f0.idx",
     "manifestVersion": "V080",
     "packInfos": [
         {
@@ -145598,7 +145598,7 @@
             "name": "lpack_init5",
             "hash": "",
             "md5": "",
-            "totalSize": 360736823,
+            "totalSize": 360736715,
             "abSize": 0,
             "cid": 16090
         },
